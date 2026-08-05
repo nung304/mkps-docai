@@ -1,0 +1,27 @@
+{
+  "name": "mkps-docai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "prisma db push --accept-data-loss && next start",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@prisma/client": "^5.20.0",
+    "docxtemplater": "^3.50.0",
+    "jszip": "^3.10.1",
+    "next": "14.2.35",
+    "pizzip": "^3.1.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "prisma": "^5.20.0",
+    "typescript": "^5.5.3"
+  }
+}
